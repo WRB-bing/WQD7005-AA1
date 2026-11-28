@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-28T11:54:27.038712Z",
+  "_captured_run_id": "r_ea665a6236ae43ff9184c5dd835440cd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.NODES has 9 observations and 7 variables.",
+    "NOTE: The data set WORK.NODEPROPS has 316 observations and 3 variables.",
+    "NOTE: The data set WORK.CONNECT has 12 observations and 2 variables.",
+    "NOTE: The data set WORK.ACTIONS has 1 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
