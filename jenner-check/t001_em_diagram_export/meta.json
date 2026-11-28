@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_em_diagram_export",
+  "source_file": "7005 SAS EM.sas",
+  "source_blob_sha": "70881596ad619933e8666530ec5fb31e7105b974",
+  "source_commit": "70c6da00620d91e153ac3c44f6ca47c9525f48a7",
+  "notes": "Enterprise Miner diagram export (workspace, nodes, nodeprops, connect, actions data sets); copy is the file up to, not including, the final %em5batch call; autoexec caps obs at 100."
+}
